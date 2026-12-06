@@ -1,0 +1,33 @@
+name: feedback_app
+description: A User Feedback Collection Application with Google Sign-In, structured multi-step feedback, media capture, biometric-gated CSV export, and local sqflite persistence.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.6
+  get_it: ^8.0.2
+  equatable: ^2.0.5
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  firebase_storage: ^12.3.6
+  google_sign_in: ^6.2.2
+  local_auth: ^2.3.0
+  image_picker: ^1.1.2
+  device_info_plus: ^11.1.1
+  csv: ^6.0.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  test: ^1.25.8
+
+flutter:
+  uses-material-design: true
